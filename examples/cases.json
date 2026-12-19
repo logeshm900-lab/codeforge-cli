@@ -1,0 +1,6 @@
+[
+  {"name":"positive numbers","stdin":"2 3\n","stdout":"5\n"},
+  {"name":"negative number","stdin":"-8 3\n","stdout":"-5\n"},
+  {"name":"zero","stdin":"0 0\n","stdout":"0\n"},
+  {"name":"invalid input","stdin":"oops\n","stdout":"","exit_code":2}
+]
